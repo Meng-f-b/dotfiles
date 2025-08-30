@@ -1,0 +1,15 @@
+[user]
+	name = 100016074-Meng Fanbo
+	email = 3461494221@qq.com
+[core]
+	editor = vim
+[alias]
+	co = checkout
+	ci = commit
+	st = status
+	br = branch
+	lg = log --graph --pretty=format:'%C(bold yellow)<%h>%Creset %C(bold red)<%ad>%Creset %s %C(bold blue)<%an>%Creset' --date=format:'%Y-%m-%d %H:%M:%S' --abbrev-commit
+	unstage = reset HEAD
+	last = log -1
+[color]
+	ui = true
